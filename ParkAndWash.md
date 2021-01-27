@@ -8,13 +8,13 @@ public sealed class ParkAndWash : IMyServiceHandler
 ### Properties
 Access | Type | Name | Description
 ---|---|---|---|
-public static | [ParkAndWash]() | ServiceHandler | Gets the service handler singleton `object`
-public | `IReadOnlyList<`[IMyServiceBase]()`>` | Services | The collection of [IMyServiceBase]() `objects`
+public static | [ParkAndWash](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/ParkAndWash) | ServiceHandler | Gets the service handler singleton `object`
+public | `IReadOnlyList<`[IMyServiceBase](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyServiceBase)`>` | Services | The collection of [IMyServiceBase](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyServiceBase) `objects`
 
 ### Methods
 Access | Return Type | Definition | Description |
 ---|---|---|---|
-public | [IMyServiceBase]() | ServiceHandler[`string`] | Returns the first occurence of type [IMyServiceBase]() that matches the specified `string` value
-public | `void` | InjectService([IMyServiceBase]()) | Inject a `new` [IMyServiceBase]() into the [IMyServiceHandler]()
-public | `bool` | RemoveService([IMyServiceBase]()) | Remove a [IMyServiceBase]() `object` from the [IMyServiceHandler]()
-public | `T` | GetServiceAs<`T`>(string) | Get an [IMyServiceBase]() converted to an instance of type `T` and returns the first occurence that matches the `string` value, as an instance of type `T`
+public | [IMyServiceBase](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyServiceBase) | ServiceHandler[`string`] | Returns the first occurence of type [IMyServiceBase](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyServiceBase) that matches the specified `string` value
+public | `void` | InjectService([IMyServiceBase](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyServiceBase)) | Inject a `new` [IMyServiceBase](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyServiceBase) into the [IMyServiceHandler](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyServiceHandler)
+public | `bool` | RemoveService([IMyServiceBase](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyServiceBase)) | Remove a [IMyServiceBase](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyServiceBase) `object` from the [IMyServiceHandler](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyServiceHandler)
+public | `T` | GetServiceAs<`T`>(string) | Get an [IMyServiceBase](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyServiceBase) converted to an instance of type `T` and returns the first occurence that matches the `string` value, as an instance of type `T`
