@@ -8,8 +8,8 @@ public sealed class ParkAndWash : IMyServiceHandler
 ### Properties
 Access | Type | Name | Description
 ---|---|---|---|
-public static | [ParkAndWash]() | ServiceHandler
-public | `IReadOnlyList<`[IMyServiceBase]()`>` | Services
+public static | [ParkAndWash]() | ServiceHandler | Gets the service handler singleton `object`
+public | `IReadOnlyList<`[IMyServiceBase]()`>` | Services | The collection of [IMyServiceBase]() `objects`
 
 ### Methods
 Access | Return Type | Definition | Description |
