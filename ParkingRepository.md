@@ -13,7 +13,7 @@ Access | Type | Name | Description
 Access | Return Type | Definition | Description |
 ---|---|---|---|
 public | `bool` | DeleteData<`IDType`>(`IDType`) |
-public | [IMyParkingSpot]() | GetDataByIdentifier<`IDType`>(`IDType`) |
-public | `IEnumerable<`[IMyParkingSpot]()`>` | GetEnumerable() |
-public | `bool` | InsertData([IMyParkingSpot]()) |
-public | `bool` | UpdateData([IMyParkingSpot]()) |
+public | [IMyParkingSpot](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/ParkingSpot) | GetDataByIdentifier<`IDType`>(`IDType`) |
+public | `IEnumerable<`[IMyParkingSpot](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/ParkingSpot)`>` | GetEnumerable() |
+public | `bool` | InsertData([IMyParkingSpot](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/ParkingSpot)) |
+public | `bool` | UpdateData([IMyParkingSpot](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/ParkingSpot)) |
