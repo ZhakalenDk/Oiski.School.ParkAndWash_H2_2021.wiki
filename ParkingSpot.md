@@ -14,11 +14,11 @@ protected static | `int` | lotCount |
 Access | Type | Name | Description
 ---|---|---|---|
 public | `int` | ID |
-public | [SpotType]() | Type |
+public | [SpotType](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/SpotType) | Type |
 public | `bool` | Occupied |
 public | `decimal` | SpotFee |
 
 ### Methods
 Access | Return Type | Definition | Description |
 ---|---|---|---|
-public| NaN | [ParkingSpot]()([SpotType]()) |
+public| NaN | [ParkingSpot](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/ParkingSpot)([SpotType](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/SpotType)) |
