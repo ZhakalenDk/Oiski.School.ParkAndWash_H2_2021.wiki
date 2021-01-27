@@ -10,7 +10,7 @@ Access | Type | Name | Description
 ---|---|---|---|
 public | `int` | ID |
 public | `bool` | Occupied |
-public | [SpotType]() | Type |
+public | [SpotType](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/SpotType) | Type |
 public | `decimal` | SpotFee |
 
 ### Methods
