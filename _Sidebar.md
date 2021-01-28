@@ -1,7 +1,7 @@
 # Table of Contents
 - [Home](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki)
 - **Base**
-  - **[Factory](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/Factory)
+  - [Factory](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/Factory)
   - [IMyRepository](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyRepository)
   - [ParkAndWash](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/ParkAndWash)
 - **Parking**
