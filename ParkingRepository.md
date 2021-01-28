@@ -13,10 +13,12 @@ private | `string` | filePath
 ### Properties
 Access | Type | Name | Description
 ---|---|---|---|
+public static | [ParkingRepository](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/ParkingRepository) | Link
 
 ### Methods
 Access | Return Type | Definition | Description |
 ---|---|---|---|
+private | NaN | [ParkingRepository](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/ParkingRepository)() |
 public | `bool` | DeleteData<`IDType`>(`IDType`) |
 public | [IMyParkingSpot](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/ParkingSpot) | GetDataByIdentifier<`IDType`>(`IDType`) |
 public | `IEnumerable<`[IMyParkingSpot](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/ParkingSpot)`>` | GetEnumerable() |
