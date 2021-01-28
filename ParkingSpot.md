@@ -21,4 +21,5 @@ public | `decimal` | SpotFee |
 ### Methods
 Access | Return Type | Definition | Description |
 ---|---|---|---|
+internal | NaN | [ParkingSpot](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/ParkingSpot)() |
 public| NaN | [ParkingSpot](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/ParkingSpot)([SpotType](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/SpotType)) |
