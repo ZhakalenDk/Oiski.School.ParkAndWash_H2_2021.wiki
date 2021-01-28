@@ -5,6 +5,11 @@ namespace Oiski.School.ParkAndWash_H2_2021.Parking
 public sealed class ParkingRepository : IMyRepository<IMyParkingSpot>
 ```
 
+### Fields
+Access | Type | Name | Description
+---|---|---|---|
+private | `string` | filePath
+
 ### Properties
 Access | Type | Name | Description
 ---|---|---|---|
