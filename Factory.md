@@ -17,3 +17,4 @@ public static | [IMyService](https://github.com/ZhakalenDk/Oiski.School.ParkAndW
 public static | [IMyParkingSpot](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyParkingSpot) | CreateParkingSpot([SpotType](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/SpotType)) |
 internal static | [IMyParkingSpot](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyParkingSpot) | CreateDefaultParkingSpot() | 
 public static | [IMyTicket](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyTicket) | CreateTicket(`int`,`decimal`) |
+internal static | [IMyTicket](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/IMyTicket) | CreateDefaultTicket() |
