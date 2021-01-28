@@ -17,4 +17,5 @@ public | `decimal` | OccupationPricePrHour |
 ### Methods
 Access | Return Type | Definition | Description |
 ---|---|---|---|
-public | NaN | Ticket(`int`,`decimal`) |
+internal | NaN | [Ticket](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/Ticket)() |
+public | NaN | [Ticket](https://github.com/ZhakalenDk/Oiski.School.ParkAndWash_H2_2021/wiki/Ticket)(`int`,`decimal`) |
